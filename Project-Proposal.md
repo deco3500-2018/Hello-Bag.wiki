@@ -5,7 +5,6 @@
 # **3.0 Design Opportunity / Concept**
 
 # **4.0 Plan**
-***
 
 
 # **5.0 Team**
