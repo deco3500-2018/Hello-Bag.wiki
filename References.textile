@@ -1,6 +1,7 @@
 Australian Institution of Health and Welfare, AIHW. (2018). Overweight & obesity. Retrieved from: https://www.aihw.gov.au/reports-statistics/behaviours-risk-factors/overweight-obesity/overview 
 
-Centers for Diseases Control and Prevention. (2015). The Health Effects of Overweight and Obesity. Retrieved from: https://www.cdc.gov/healthyweight/effects/index.htm
+Centers for Diseases Control and Prevention. (2015). The Health Effects of Overweight and Obesity. Retrieved from: https://www.cdc.gov/healthyweight/effects/index.html
+
 Heart Foundation. (2015). Overweight and obesity statistics. Retrieved from: https://www.heartfoundation.org.au/about-us/what-we-do/heart-disease-in-australia/overweight-and-obesity-statistics
 
 Strelan, P., & Hargreaves, D. (2005). Reasons for exercise and body esteem: Men's responses to self-objectification. Sex Roles, 53(7-8), 495-503. doi:http://dx.doi.org/10.1007/s11199-005-7137-5
