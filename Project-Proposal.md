@@ -46,15 +46,15 @@ There are some of the detection sports data application already offering on mobi
 
 SportsLife has many areas of social and mobile computing theory apply to make the concept more professional. 
 
-* Communication: Users can use this application to communicate with other users. Through use SportsLife, users can share their personal workout state with other registered users and send message for connect with users to communicate their sports experience. That was a main function for SportsLife as a sports social media platform.
+* **Communication**: Users can use this application to communicate with other users. Through use SportsLife, users can share their personal workout state with other registered users and send message for connect with users to communicate their sports experience. That was a main function for SportsLife as a sports social media platform.
 
-* Collaboration: Application users and the application developer working collaboration was helpful to make the application build a better environment for maximize the app utilization. Users need to update their personal healthy details, like height and weight to make the application calculate the correct BMI to help users getting the most suitable sports plan.
+* **Collaboration**: Application users and the application developer working collaboration was helpful to make the application build a better environment for maximize the app utilization. Users need to update their personal healthy details, like height and weight to make the application calculate the correct BMI to help users getting the most suitable sports plan.
 
-* Social interactivity: This application aims to motivate users changing their sports behavior from friends ranking and communicate, and encourage users doing sports together. That was connect with the social computing in this application.
+* **Social interactivity**: This application aims to motivate users changing their sports behavior from friends ranking and communicate, and encourage users doing sports together. That was connect with the social computing in this application.
 
-* Portability: The application can gather users' daily workout data from the mobile API, form gather the workout data, the application can build the workout data ranking in users' registered friends, from the ranking that can stimulate users' positive compete to motivate then to doing sports. Moreover, the application can connect with other social media platforms through the platform APl to make users invite more friends doing sports together and share their workout state with friends to motivate people doing sports together.
+* **Portability**: The application can gather users' daily workout data from the mobile API, form gather the workout data, the application can build the workout data ranking in users' registered friends, from the ranking that can stimulate users' positive compete to motivate then to doing sports. Moreover, the application can connect with other social media platforms through the platform APl to make users invite more friends doing sports together and share their workout state with friends to motivate people doing sports together.
 
-* Individuality: The technology was to suit individual needs, users can make their personal workout plan to achieve their personal sports goal and changing their sports behavior.
+* **Individuality**: The technology was to suit individual needs, users can make their personal workout plan to achieve their personal sports goal and changing their sports behavior.
 
 
 
