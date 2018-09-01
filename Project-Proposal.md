@@ -22,6 +22,33 @@ As obesity is always a public health problem in Australia, our group wants to cr
 
 In summary, we think healthy aging is a valuable concept in aged society and we also want to contribute to it through help people to prevent diseases. As overweight and obesity is a universal phenomenon in Australia and many other countries, and it is also related to many kinds of disease that are affecting elder people’s life quality, we want to encourage people to do exercise to avoid obesity and keep health then prevent diseases. Because doing exercise could bring benefits to every people although we are not old yet, and we can be healthier and prevent aging if we start to do it earlier, the target users of us should also include young people.  
 
+## Change behavior
+
+As we all know, changing behavior is a long-term thing, so people may give up for a variety of reasons. In order to help people change their lifestyles to prevent healthy aging, we have done some research on the factors that helping people to change behavior and summarized as follows:
+
+1.	Knowledges
+2.	Social motivation
+3.	pioneer
+4.	structural motivation
+5.	Feedback
+6.	Preparation before next behavior
+
+In the process of changing people's behavior, mastering relevant knowledge can better understand the impact of changing behavior and make plans. Many people do not have the awareness and knowledge to prevent the health aging, so I think we should provide them with information about healthy aging and help them evaluate their own situation, so that they can have a better understanding of their own health. At that time, it is helpful that changing their unhealthy lifestyle by providing them more knowledge about their health and helping them make plans.
+
+Social motivation refers to the fact that people are influenced by the words and actions of those around them, such as family and friends. These effects can be positive or negative. In changing behavior, people should receive more positive information and try to avoid negative information. From behaviorists such as B. F. Skinner come the learning theories, Individuals learn by imitating the actions of others. At this stage, the person doing the same thing will often give you positive feedback and encourage you to keep doing it.
+
+The best way to accomplish something you've never done is to find someone who has done it. So the feedback of pioneer is very positive for people at this point, because they have successfully changed themselves and they can be the target of people's efforts. In addition, after people successfully change their goals, they can also act as pioneers to influence more people, which is a positive cycle.
+
+Structural motivation refers to the use of reasonable structural design to encourage behavior change. According to B. F. Skinner, rewards are essential to ensuring repetition of behavior. Set small goals that are easy to achieve and reward people for reaching them. These rewards can be rewards for merely making progress, or they can be rewards for indulging without getting in the way of goals. This design encourages users to return on next day and keep doing.
+
+It is essential that give feedback to people after they complete one task. The right feedback shows people's progress and what task they achieve. Showing people their progress and giving affirmation is a great way to encourage them. As above, people are influenced by what others say and do. Similarly, positive feedback has a positive effect on people so that it increases their confidence and makes them more motivated.
+
+The final factor is to prepare for the next day's action in advance, so that people will be more motivated to do it the next day. For example, it's easier to go fishing next day if you pack your bags the day before. 
+
+To sum up, we think these factors play an important role in changing people's behavior, so we start from these aspects and consider them to add new details and functions in concept design.
+
+
+
 # **3.0 Design Opportunity / Concept**
 
 For help people changing the sports behaviors and prevent the healthy aging problem, this SportsLife concept was created. The concept was purposed to through using mobile application to motivate and remind users doing daily sports and keeping workout to changing users' life behaviors. In the mobile application, that can collect the daily workout data and connect with users' social media. From using API, that can collect the workout data from mobile and on the basis of data to showing push technology on mobile system to remind users to doing sports. Also, through API to connect with social media, that can share the workout data with users' social media friends and building friends workout ranking to achieve the motivate effect.
