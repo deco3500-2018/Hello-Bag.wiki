@@ -87,7 +87,6 @@ SportsLife has many areas of social and mobile computing theory apply to make th
 
 # **4.0 Plan**
 
-/Users/yuye/Desktop/屏幕快照 2018-09-01 下午10.32.06.png
 |  Project Phase  |   Description  |  Date  |  Notes  |
 |--------|--------|--------|-------|
 |  Initial Requirements  |  Group meeting |  week 8   |   Create the initial app ideas  |
