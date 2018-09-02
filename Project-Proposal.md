@@ -105,6 +105,10 @@ During the Requirements Phase, the tasks that were previously identified in rese
 
 The Design Phase seeks to describe all the functionality of the application in a correct and coordinated way. From the analysis of Requirements Phase, we can understand user needs and conducting requirements of the application, the feedback should be reflected in the Design Phase. This phase will be broken down into low-fidelity prototype and refined prototype based on testing session. During the Design Phase, the style guide is applied in each necessary component which is followed design principles. This requires us to use uniform colors, fonts and typography to present high-level design of the application. In addition, according to the information acquired in this phase, we will redefine the plan for future work. Since we have a good understanding of whether each component is suitable for this application and users, we will start to create and test low-fidelity prototype.
 
+ # 4.2 Prototype & Evaluation Phase
+The Prototype Phase seeks to gain insights in an application creating process. In order to discover any problems, this method provides cheap and scaled down version of the application. Based on the research of Design Phase, we should have created the low-fidelity prototype already, during this phase, we will test it by observing user interaction and taking detailed notes on their behavior. Because the application is designed to motivate people to exercise, we want to get users feedback about the function of the application so that we can make it more attractive and functionality. As perceived in our research, most existing applications do not have an effective function to encourage people to exercise, we want to focus on testing this function from low-fidelity prototype, and also make some colors, fonts and typography changes based on user feedback.
+
+
 
 # **5.0 Team**
 
