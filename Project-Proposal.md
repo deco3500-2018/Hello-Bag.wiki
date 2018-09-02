@@ -100,6 +100,11 @@ SportsLife has many areas of social and mobile computing theory apply to make th
 |  Initial Requirements  |  Group working |  week 8   |   Create the initial app ideas  |
 |  Initial Design | Group working |  week 9 | Build a rudiment for design |
 
+4.1 Initial Requirements & Design Phase  
+During the Requirements Phase, the tasks that were previously identified in research phase are redefined and further analyzed and tested into high-level application requirements that define the function in more detail in terms of user needs, processes and application feedback. The information acquired at this phase will have a serious impact on the plan for the Design Phase. Detailed requirements are derived from detailed feedback from users, this requires us to collect more data from different ways. For our project, in order to motivate people to participate in sports, and understand how to motivate them effectively, we think interviews and questionnaires are a good way to start. Through interviews and surveys of people who want to exercise but fail to take action, the feedback we gathered is able to give us valuable information about how to create an effective application.
+The Design Phase seeks to describe all the function of the application in a correct and coordinated way. From the analysis of Requirements Phase, we can understand user needs and conducting requirements of the application, the feedback should be reflected in the Design Phase. This phase will be broken down into low-fidelity prototype and refined prototype based on testing session. During the Design Phase, the style guide is applied in each necessary component which is followed design principles. This requires us use uniform colors, fonts and typography to present high level design of the application. In addition, according to the information acquired in this phase, we will redefine the plan for future work. Since we have good understanding of whether each component is suitable for this application and users, we will start to create and test low-fidelity prototype.
+
+
 # **5.0 Team**
 
 # **6.0 SCORE Analysis**
