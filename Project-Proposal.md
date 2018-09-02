@@ -3,7 +3,7 @@ Healthy aging is a valuable goal for everybody to achieve, our group also want t
 ![a testing image](https://github.com/deco3500-2018/Hello-Bag/blob/master/desertTile%EF%BC%88walkable%EF%BC%89.png)
 
 # **2.0 Domain/Problem Space**
-## 2.0.1Healthy aging and exercise:
+## 2.1Healthy aging and exercise:
 Healthy aging is a popular topic in current society, the meaning of this word is “have the opportunity to live a long and healthy life” as well as “developing and maintaining the functional ability that enables wellbeing in older age” (World Health Organization [WHO], 2018). As the number of aged people increasing, healthy aging is no longer only a personal value but also a social topic should be paid attention to, it has different extent of meanings in increasing social wellbeing and economic value. Our group thinks the disease is one of the most important factors that is influencing elder people’s living quality, especially chronic diseases. Thus, we want to help people to increase physical health and then prevent diseases. 
 
 In current society, the convenient life patterns make people getting used to staying at home, the busy life path of students and young people also make them have less time to do exercise or outside activities. However, this kind of phenomenon also leads to an increase of obesity rate. Compared with the obesity rate of Australians in 1995, this data increased by 49 percent to 27.9% until 2015(Heart Foundation, 2015). Based on the definition provided by the Australian Institution of Health and Welfare (AIHW, 2017), it means that there is 27.9 percent of Australians whose BMI is above 30 in 2015. Obesity is an important problem in public health and related to many kinds of disease, it is also the problem that our group wants to address. 
@@ -24,7 +24,7 @@ As obesity is always a public health problem in Australia, and there is a strong
 
 In summary, we think healthy aging is a valuable concept in aged society and we also want to contribute to it through help people to prevent diseases. As overweight and obesity is a universal phenomenon in Australia and many other countries, and it is also related to many kinds of disease that are affecting elder people’s life quality, we want to encourage people to do exercise to avoid obesity and keep health then prevent diseases. Because doing exercise could bring benefits to every people although we are not old yet, and we can be healthier and prevent aging if we start to do it earlier, the target users of us should also include young people.  
 
-## 2.0.2Change behavior
+## 2.2Change behavior
 
 As we all know, changing behavior is a long-term thing, so people may give up for a variety of reasons. In order to help people change their lifestyles to achieve healthy aging, we have done some research on the factors that helping people to change behavior and summarized as follows:
 
@@ -66,13 +66,13 @@ As the research, making plan is a useful method to formation of a habit. For hel
 
 Overall, this concept was aim to help users through using this application to changing their sports behavior to have a healthy and scientific sport sate.
 
-## 3.0.1 Aim and audience
+## 3.1 Aim and audience
 Our target audience is the people who want to build personal sports plan and change their sports behaviors or people who want to detect their daily sports state to keep healthy. This application was aim to help users to changing their sport behavior to achieve healthy aging and create a social platform for users to motivate each other keep doing sports.
 
-## 3.0.2 Different from other current offerings
+## 3.2 Different from other current offerings
 There are some of the detection sports data application already offering on mobile, most of them was tension on the detection function for make users know about their daily workout state. These applications were more focused on the users' individual workout, they were less on the social function for users to communicate with other people who was doing sports. In comparison, our concept was more tension the motivation functions to help users changing sports behavior, like the workout data ranking in users' friends, and share the workout state on users' social media platform or share personal sports experience in SportsLife application. Through the ranking and share function to provide a useful platform for users to motivate doing sports in friends and make this application as a disguised sports social media platform.
 
-## 3.0.3 Areas of Social & Mobile Computing
+## 3.3 Areas of Social & Mobile Computing
 
 SportsLife has many areas of social and mobile computing theory apply to make the concept more professional. 
 
