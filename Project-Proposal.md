@@ -102,6 +102,10 @@ The Prototype Phase seeks to gain insights in an application creating process. I
 
 The Evaluation Phase during the Prototype Phase implementation may examine whether the tasks is successfully achieving its intended goal. This phase can be used to implement mid-course corrections to application and shed light on implementation processed. The Evaluation Phase can be divided into testing and test analyzing session. The main purpose of testing is to determine whether the prototype meets user requirements. There are some specific items need to be tested, for example, function, icons, and task flows. The next phase is to analysis the test results from user behavior of the test.
 
+### 4.3 Iteration & Evaluation Phase
+The Iteration and Evaluation Phase is a particular implementation of prototype that focus on integrated and comprehensive progress, which then progressively gains more comprehensive functionality until the final application is complete. The concept of incremental development is a common method of iteration, this method allows incremental alteration changes in each new iteration phase. In this application we will drill down and document each iteration model, including how the process is actually implemented within the application, and both the advantages and disadvantages that can arise from its use.
+
+
 
 
 # **5.0 Team**
