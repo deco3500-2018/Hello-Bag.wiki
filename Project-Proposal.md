@@ -1,5 +1,6 @@
 # **1.0 Introduction**
 Healthy aging is a valuable goal for everybody to achieve, our group also want to contribute to it. As diseases and other similar health problems are important factors that are affecting elder people’s life quality, we want to encourage people to do exercises and improve body quality to prevent diseases. The SportsLife is a concept of mobile application that can encourage people to persist to do exercises regularly through four main functions. These functions are workout planner, workout plan selection, workout result sharing and reminder, they are designed based on the background knowledge we have collected and other behavior change theories. In the domain/space part, we will introduce the information we have collected. In the concept part, we will introduce which functions the application should have and its target users in our mind detailly. After that, we will also discuss our plan about how to finish the application during this semester in the planning part. 
+![a testing image](https://github.com/deco3500-2018/Hello-Bag/blob/master/desertTile%EF%BC%88walkable%EF%BC%89.png)
 
 # **2.0 Domain/Problem Space**
 ## 2.0.1Healthy aging and exercise:
