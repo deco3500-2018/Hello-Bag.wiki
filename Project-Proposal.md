@@ -90,16 +90,6 @@ SportsLife has many areas of social and mobile computing theory apply to make th
 
  # **4.0 Plan**
 
-|  Project Phase  |   Description  |  Date  |  Notes  |
-|--------|--------|--------|-------|
-|  Initial Requirements  |  Group meeting |  week 8   |   Create the initial app ideas  |
-|  Initial Requirements  |  Group meeting |  week 8   |   Complete ideas  |
-|  Research Phase  |  Research for the app |  week 8   |   Researching for the domain and app ideas  |
-|  Research Phase  |  Observation aim users |  week 8   |   Observation for close the aim users  |
-|  Research Phase  |  Group working |  week 8   |   Develop the ideas through the research result  |
-|  Initial Requirements  |  Group working |  week 8   |   Create the initial app ideas  |
-|  Initial Design | Group working |  week 9 | Build a rudiment for design |
-
 ![](https://github.com/deco3500-2018/Hello-Bag/blob/master/A3_plan.png)
 
  ### # 4.1 Initial Requirements & Design Phase  
