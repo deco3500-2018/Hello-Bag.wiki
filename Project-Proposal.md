@@ -105,6 +105,9 @@ The Evaluation Phase during the Prototype Phase implementation may examine wheth
 ### 4.3 Iteration & Evaluation Phase
 The Iteration and Evaluation Phase is a particular implementation of prototype that focus on integrated and comprehensive progress, which then progressively gains more comprehensive functionality until the final application is complete. The concept of incremental development is a common method of iteration, this method allows incremental alteration changes in each new iteration phase. In this application we will drill down and document each iteration model, including how the process is actually implemented within the application, and both the advantages and disadvantages that can arise from its use.
 
+### 4.4 Final Prototype Phase 
+During the Final Prototype Phase, we should complete high-fidelity prototype which can interact with users effectively. In order to measure human interaction, this prototype can be done by design software, this including Illustrators, Photoshop, Sketch and InVision. This prototype should demonstrate all the features of the final product, the UX and UI is a high-fidelity design. After testing the final product prototype, we should gather user feedback and evaluate whether the application meets user experience goals. If there is any change of the tasks, this phase should be combined with the iteration phase, and retest the new iteration product. 
+
 
 
 
