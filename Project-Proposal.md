@@ -1,6 +1,6 @@
 # **1.0 Introduction**
 Healthy aging is a valuable goal for everybody to achieve, our group also want to contribute to it. As diseases and other similar health problems are important factors that are affecting elder people’s life quality, we want to encourage people to do exercises and improve body quality to prevent diseases. The SportsLife is a concept of mobile application that can encourage people to persist to do exercises regularly through four main functions. These functions are workout planner, workout plan selection, workout result sharing and reminder, they are designed based on the background knowledge we have collected and other behavior change theories. In the domain/space part, we will introduce the information we have collected. In the concept part, we will introduce which functions the application should have and its target users in our mind detailly. After that, we will also discuss our plan about how to finish the application during this semester in the planning part. 
-![a testing image](https://github.com/deco3500-2018/Hello-Bag/blob/master/desertTile%EF%BC%88walkable%EF%BC%89.png)
+
 
 # **2.0 Domain/Problem Space**
 ## 2.1 Healthy aging and exercise:
@@ -99,7 +99,7 @@ SportsLife has many areas of social and mobile computing theory apply to make th
 |  Research Phase  |  Group working |  week 8   |   Develop the ideas through the research result  |
 |  Initial Requirements  |  Group working |  week 8   |   Create the initial app ideas  |
 |  Initial Design | Group working |  week 9 | Build a rudiment for design |
-
+![](https://github.com/deco3500-2018/Hello-Bag/blob/master/A3_plan.png)
  ### # 4.1 Initial Requirements & Design Phase  
 During the Requirements Phase, the tasks that were previously identified in research phase are redefined and further analyzed and tested into high-level application requirements that define the function in more detail in terms of user needs, processes and application feedback. The information acquired at this phase will have a serious impact on the plan for the Design Phase. Detailed requirements are derived from detailed feedback from users, this requires us to collect more data from different ways. For our project, in order to motivate people to participate in sports, and understand how to motivate them effectively, we think interviews and questionnaires are a good way to start. Through interviews and surveys of people who want to exercise but fail to take action, the feedback we gathered is able to give us valuable information about how to create an effective application.
 
