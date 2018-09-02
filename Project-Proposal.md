@@ -100,6 +100,8 @@ The Design Phase seeks to describe all the functionality of the application in a
  ###   4.2 Prototype & Evaluation Phase
 The Prototype Phase seeks to gain insights in an application creating process. In order to discover any problems, this method provides cheap and scaled down version of the application. Based on the research of Design Phase, we should have created the low-fidelity prototype already, during this phase, we will test it by observing user interaction and taking detailed notes on their behavior. Because the application is designed to motivate people to exercise, we want to get users feedback about the function of the application so that we can make it more attractive and functionality. As perceived in our research, most existing applications do not have an effective function to encourage people to exercise, we want to focus on testing this function from low-fidelity prototype, and also make some colors, fonts and typography changes based on user feedback.
 
+The Evaluation Phase during the Prototype Phase implementation may examine whether the tasks is successfully achieving its intended goal. This phase can be used to implement mid-course corrections to application and shed light on implementation processed. The Evaluation Phase can be divided into testing and test analyzing session. The main purpose of testing is to determine whether the prototype meets user requirements. There are some specific items need to be tested, for example, function, icons, and task flows. The next phase is to analysis the test results from user behavior of the test.
+
 
 
 # **5.0 Team**
