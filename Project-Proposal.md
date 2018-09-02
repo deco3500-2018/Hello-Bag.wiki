@@ -33,7 +33,7 @@ As we all know, changing behavior is a long-term thing, so people may give up fo
 5.	Feedback
 6.	Preparation before next behavior
 
-In the process of changing people's behavior, mastering relevant knowledge can better understand the impact of changing behavior and make plans. Many people do not have the awareness and knowledge to prevent the health aging, so I think we should provide them with information about healthy aging and help them evaluate their own situation, so that they can have a better understanding of their own health. At that time, it is helpful that changing their unhealthy lifestyle by providing them more knowledge about their health and helping them make plans.
+In the process of changing people's behavior, mastering relevant knowledge can better understand the impact of changing behavior and make plans. Many people do not have the awareness and knowledge to achieve the healthy aging, so I think we should provide them with information about healthy aging and help them evaluate their own situation, so that they can have a better understanding of their own health. At that time, it is helpful that changing their unhealthy lifestyle by providing them more knowledge about their health and helping them make plans.
 
 Social motivation refers to the fact that people are influenced by the words and actions of those around them, such as family and friends. These effects can be positive or negative. In changing behavior, people should receive more positive information and try to avoid negative information. From behaviorists such as B. F. Skinner come the learning theories, Individuals learn by imitating the actions of others. At this stage, the person doing the same thing will often give you positive feedback and encourage you to keep doing it.
 
@@ -46,6 +46,7 @@ It is essential that give feedback to people after they complete one task. The r
 The final factor is to prepare for the next day's action in advance, so that people will be more motivated to do it the next day. For example, it's easier to go fishing next day if you pack your bags the day before. 
 
 To sum up, we think these factors play an important role in changing people's behavior, so we start from these aspects and consider them to add new details and functions in concept design.
+
 
 
 
