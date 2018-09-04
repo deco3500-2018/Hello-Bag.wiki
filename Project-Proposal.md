@@ -90,7 +90,7 @@ SportsLife has many areas of social and mobile computing theory apply to make th
 
  # **4.0 Plan**
 
-
+![](https://github.com/deco3500-2018/Hello-Bag/blob/master/A3_plan.png)
 
  ###  4.1 Initial Requirements & Design Phase  
 During the Requirements Phase, the tasks that were previously identified in research phase are redefined and further analyzed and tested into high-level application requirements that define the function in more detail in terms of user needs, processes and application feedback. The information acquired at this phase will have a serious impact on the plan for the Design Phase. Detailed requirements are derived from detailed feedback from users, this requires us to collect more data from different ways. For our project, in order to motivate people to participate in sports, and understand how to motivate them effectively, we think interviews and questionnaires are a good way to start. Through interviews and surveys of people who want to exercise but fail to take action, the feedback we gathered is able to give us valuable information about how to create an effective application.
@@ -164,4 +164,3 @@ _**Responses**_/_**Regulations**_:
 We hope to get feedback from users about the use of our APP, especially whether there is a feeling of being motivated to do exercise as we expect when using it. In addition, do users have an overly competitive idea because of the function of leaderboard. We think that's very important, and that's one of the things that we think about when we design our app, and that's one of the risk. Of course, it would be nice if users could give us suggestions on features, since users are the most vocal group.
 
 In our group, divergences of opinion may be a hindrance to some extent, but this will not affect our cooperation. This circumstance has happened not long ago, we have agreed on the general direction, but we have different views on the details. After much discussion and exchange of views, we decided on the final choice. We believe that this situation may also arise in the future, so in order to unify our views and increase efficiency, we have decided to fully discuss and use the voting mechanism to select the most appropriate resolution. In addition, language is one of our weaknesses, and mistakes in grammar can drag us down. So we decided to check each other's writing, find out the grammatical mistakes with grammar checking softwares such as “grammars”, and minimize the effect of these problems.
-
