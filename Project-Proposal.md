@@ -112,7 +112,7 @@ During the Final Prototype Phase, we should complete high-fidelity prototype whi
 
 
 # **5.0 Team**
-**Ruoran Zhao ** - Study in bachelor of multimedia design and interested in marketing area. She has flexible idea for concept and was skilled at design the UI and UX. She has flexible time to doing works and can record the message on time and give the feedback for work. She can finish her individual separated work on time, and she hope the concept was good for use. However, she was weak with the academic research. In concept proposal, she was work on create the main concept idea for collect all team members'' idea, to make the concept was useful and completely.
+**Ruoran Zhao** - Study in bachelor of multimedia design and interested in marketing area. She has flexible idea for concept and was skilled at design the UI and UX. She has flexible time to doing works and can record the message on time and give the feedback for work. She can finish her individual separated work on time, and she hope the concept was good for use. However, she was weak with the academic research. In concept proposal, she was work on create the main concept idea for collect all team members'' idea, to make the concept was useful and completely.
 
 # **6.0 SCORE Analysis**
 SCORE Analysis
