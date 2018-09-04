@@ -90,7 +90,7 @@ SportsLife has many areas of social and mobile computing theory apply to make th
 
  # **4.0 Plan**
 
-![](https://github.com/deco3500-2018/Hello-Bag/blob/master/A3_plan.png)
+
 
  ###  4.1 Initial Requirements & Design Phase  
 During the Requirements Phase, the tasks that were previously identified in research phase are redefined and further analyzed and tested into high-level application requirements that define the function in more detail in terms of user needs, processes and application feedback. The information acquired at this phase will have a serious impact on the plan for the Design Phase. Detailed requirements are derived from detailed feedback from users, this requires us to collect more data from different ways. For our project, in order to motivate people to participate in sports, and understand how to motivate them effectively, we think interviews and questionnaires are a good way to start. Through interviews and surveys of people who want to exercise but fail to take action, the feedback we gathered is able to give us valuable information about how to create an effective application.
