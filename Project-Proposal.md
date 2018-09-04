@@ -117,14 +117,52 @@ During the Final Prototype Phase, we should complete high-fidelity prototype whi
 SCORE Analysis
 The team should provide a SCORE analysis of the project and team. In conducting the analysis, you should be answering the question “What do we need to have this project succeed?” and should consider: Strengths within the team - in skills, knowledge, experience, access, attitudes, work ethic. This should look beyond the technical and design skills of the team. You are not your ability to code well in a particular language.
 
-•	Strengths around the project concept - ie. access to resources, user groups.
+**_Opportunities/Risks_**: 
+* What opportunities present themselves? 
+* What risks arise from with those opportunities? 
+* What opportunities arise from those apparent risks?
 
-•	Challenges within the team - what might prevent the team working together effectively.
+In recent years, healthy aging has become a hot social topic. Due to advanced science and technology, people's lifestyle is becoming more and more convenient, so many people have problems such as sitting for a long time, irregular life and lack of exercise. These unhealthy lifestyles lead to unhealthy influences such as obesity. However, people all want to live a long and healthy life. We saw this opportunity and designed our concept. We chose to create an app to respond to this social phenomenon and encourage people to exercise actively by taking advantage of their sense of competition and the expectation to a healthy body. We'll create a leaderboard feature that allows users to compare themselves to others and motivate them to exercise. However, this can lead to some risks. Because we want to use the leaderboard to encourage people to do exercises, if the people is very ambitious, he will do excessive exercise, which in turn can cause damage to the body.
 
-•	Challenges around the project - concept, domain, access etc
 
-•	Options - what opportunities & risks exist in the project concept, project workload or approach, team dynamics. Every opportunity is a risk, and every risk is an opportunity.
 
-•	Responses - how others might respond to the project
 
-•	Effectiveness
+**_Strengths_**/_**Services**_: 
+* What would we regard as our strength?
+* What services and capabilities do we have? 
+* What services can we call on from others?
+
+On the basis of both health and healthy aging are popular topics, an obvious strength of us is that the application which is related to these topics could attract users easier, and because exercise can bring benefits to everybody’s health, the group of our target user also will be very large. The second, because there are several exercise applications already exist, we can learn the success experience such as how to attract users from them and avoid some problems they have met.  Furthermore, the functions of “ranking list” and  “Share to social media” both are certified as effective way to encourage users to finish tasks in most of game applications, however, there is not any exist sports application have these functions. Thus, we think these functions in our application will be our strength. 
+
+In our group, there are two people achieved high grades in the course of graphic design, and there is also another people is familiar with user experience design. Their knowledge and skills also be our advantages to finish this concept. On the other hand, all of us are international students, it is an advantage for us to communicate, every people speak  English very slowly and every other people can understand. If we are a group combined by international and local students, usually it will be hard for international students to follow the local students’ discussion.
+
+ 
+ 
+
+_**Challenges**_/_**Constraints**_/_**Capabilities needed**_: 
+* What are the issues we need to address? – within the organisation? – in relationships with partners, suppliers, other stakeholders? 
+* What holds us back? 
+* What would constrain us to prevent any needed change? 
+* How will we resolve or work around those constraints? 
+* What new capabilities and services would we need? 
+* What skills would be required? 
+* What would be needed to develop these skills and services?
+
+In the process of our research, we found some obstacles and problems we might encounter. For example, if our users lack friends, the leaderboard function may not suit for them. In addition, our user base is not only young people, but also middle-aged and elderly people. As our theme is to achieve healthy aging, this leads to the need to differentiate between different age groups. When we design the functions of the app, we hope that users can share their exercise experiences in the social software, which can not only share the joy of exercise, but also encourage more people to use our app. But for international students, Facebook may not be their mainstream social software. If our app can only share experiences with a few social apps, it may cause a loss of users. These are the challenges we are facing and the problems we will need to solve.
+
+Within our group, the group structure of us is our disadvantage when it is also our advantage. Because none of us is native speaker of English, it is probable that we cannot express our thoughts fluently to other partners, and if the texture appeared on our application has grammar mistakes or unsuitable words, it will make our users confused. Thus, we think good English writing and communication skills are the capabilities we need.
+
+
+
+
+
+_**Responses**_/_**Regulations**_: 
+* What responses would we expect from other stakeholders? from customers? competitors? providers? partners? 
+* What regulations might arise in response to our strategy? 
+* What would be the impacts of new or upcoming legislation?
+
+We hope to get feedback from users about the use of our APP, especially whether there is a feeling of being motivated to do exercise as we expect when using it. In addition, do users have an overly competitive idea because of the function of leaderboard. We think that's very important, and that's one of the things that we think about when we design our app, and that's one of the risk. Of course, it would be nice if users could give us suggestions on features, since users are the most vocal group.
+
+In our group, divergences of opinion may be a hindrance to some extent, but this will not affect our cooperation. This circumstance has happened not long ago, we have agreed on the general direction, but we have different views on the details. After much discussion and exchange of views, we decided on the final choice. We believe that this situation may also arise in the future, so in order to unify our views and increase efficiency, we have decided to fully discuss and use the voting mechanism to select the most appropriate resolution. In addition, language is one of our weaknesses, and mistakes in grammar can drag us down. So we decided to check each other's writing, find out the grammatical mistakes with grammar checking softwares such as “grammars”, and minimize the effect of these problems.
+
+
