@@ -114,6 +114,8 @@ During the Final Prototype Phase, we should complete high-fidelity prototype whi
 # **5.0 Team**
 **Ruoran Zhao** - Study in bachelor of multimedia design and interested in marketing area. She has flexible idea for concept and was skilled at design the UI and UX. She has flexible time to doing works and can record the message on time and give the feedback for work. She can finish her individual separated work on time, and she hope the concept was good for use. However, she was weak with the academic research. In concept proposal, she was work on create the main concept idea for collect all team members'' idea, to make the concept was useful and completely.
 
+**Yuchen Zhou** is studying for a Bachelor of Information Technology and major in UX design, but he also is interested in networking, so he studied many networking and information security courses. He does not have any very outstanding skills, but he also thinks he does not have any obvious weakness. In this semester, he wants to improve his UX design abilities especially the ability of prototyping and communicate more with other people. 
+
 # **6.0 SCORE Analysis**
 SCORE Analysis
 The team should provide a SCORE analysis of the project and team. In conducting the analysis, you should be answering the question “What do we need to have this project succeed?” and should consider: Strengths within the team - in skills, knowledge, experience, access, attitudes, work ethic. This should look beyond the technical and design skills of the team. You are not your ability to code well in a particular language.
