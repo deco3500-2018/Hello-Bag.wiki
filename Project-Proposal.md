@@ -172,4 +172,6 @@ In our group, divergences of opinion may be a hindrance to some extent, but this
 
 _**Effectiveness**_: 
 * Is it efficient?
+
+
 To work effectively, we decided to follow our plan firmly and communicate frequently. The working progress of every round should be "research - prototype - analysis - refine the concept", we will record and document what we did during the process. If conflicts appear, we will execute the method we have introduced in "team contract" to solve the conflict to avoid extra time will be wasted. Good working direction and methods could make work effective and more efficient, the plan we have confirmed is based on the research we have done the information we have collected, we believe it is reasonable and reliable.   
