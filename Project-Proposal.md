@@ -118,6 +118,8 @@ During the Final Prototype Phase, we should complete high-fidelity prototype whi
 
 **Ye Yu** - Study in Master of Interaction Design. She has studied Graphic Design in her bachelor's degree for 4 years, so she familiar with design software, for example, Photoshop, Illustrator, Indesign. She has a better understanding on propotype creating. However, she is not good at critical thinking about a project or paper.
 
+**Fan Yu** - Study in Bachelor of Information Technology and major in user experience. Although he is not good at programming, he has many flexible and innovative ideas in design. He is also keen on thinking about new things and making suggestions for improvement. This semester, he devoted himself to improving his ability to realize his design ideas, and actively participated in group work to improve his communication skills.
+
 # **6.0 SCORE Analysis**
 
 **_Opportunities/Risks_**: 
