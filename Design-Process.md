@@ -13,6 +13,15 @@ https://docs.google.com/forms/d/e/1FAIpQLSeqF3y1vZmPzxFN_kqPZKL8jhrIvpAI840oIHs0
 
 # Phase 2
 
+TO DO BEFORE STAND UP 2
+1. Style guide finished - Ye
+2. Low-fidelity user testing – Ruoran & Fan
+3. Analyze surveys – Ruoran & Fan
+4. Analyze interviews - Yuchen
+5. Iterate on low-fidelity prototype – Ye
+6. Arduino connecting - Yuchen
+
+
 
 
 
