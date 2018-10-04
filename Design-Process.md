@@ -47,8 +47,11 @@ TO DO BEFORE STAND UP 2
 ##  Testing plan
 
 Application name: SportsLife
+
 Feature team name: Hello bag
+
 Location of testing: UQ campus
+
 Number of participants: 5
 
 **Background**
