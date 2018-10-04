@@ -100,6 +100,7 @@ Participants was asked to use the prototype to do the test.
 A style guide is a set of standards for the design of the SportsLife application, either for general use or for specifically with the application. A brand style guide takes the heart and soul of SportsLife and translates it into design. 
 
 Color Palette
+![](https://github.com/deco3500-2018/Hello-Bag/blob/master/color.png)
 * Color #1: #935daa
 * Color #2: #f3b442
 * Color #3: #4132bc
@@ -110,7 +111,7 @@ Font Family
 * Font Family Headers: Arial; Bold
 * Font Family Body: Arial; Regular
 
-### Iconography
+Iconography
 
 
 
