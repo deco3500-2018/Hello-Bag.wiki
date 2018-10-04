@@ -61,15 +61,18 @@ Font Family
 
 
 ### Testing plan
+
 Application name: SportsLife
 Feature team name: Hello bag
 Location of testing: UQ campus
 Number of participants: 5
 
 **Background**
+
 The SportsLife is a mobile application that can motivate people to continue with their own workout plan regularly through four basic functions. These functions include raising virtual animals which was keep life through user doing workout, workout planner, workout result sharing and ranking, they are designed based on the background information we have gathered, and the theories of behaviour change.
 
 **Purpose**
+
 Through the testing, that was aim to 
 1.Determine if the application we made for the items is immediately recognisable to players, without explanation.
 2.Improve the existing functions.
@@ -78,11 +81,13 @@ Through the testing, that was aim to
 5.Which part of the application was the most excellent?
 
 **Form of the Prototype**
+
 For testing the function use and UI design style. The current Low-Fidelity prototype was used to doing the user testing.
 
 Participants was asked to use the prototype to do the test.
 
-**Testing Approach **
+**Testing Approach**
+
 * Through the testing I want to determine if the application we made for the items is immediately recognisable to players, without explanation.
 1.	Explain the background of the application for tester, but not explain the functions
 2.	Show the prototype to tester
