@@ -1,25 +1,46 @@
 # Phase 1
-## Survey for build the application:
+**User Research:**
+* Conclude findings based on domain research
+* Think about problem space and user requirements
+* Think about how we can satisfy user requirements with innovative methods  
 
-### 1. Do you like do sports?
+
+**Prototype:**
+* Finish the low fidelity prototype
+* Study Arduino for future prototype
+
+
+**Potential Tasks to do before Stand Up 2:**
+* Modify low fidelity prototype based on tutor’s feedback  - Ye
+* Create interview plan - Fan & Ruoran
+* Create online survey form - Fan & Ruoran
+* Conduct user test - All
+* Documentation of intended features - Yuchen
+* Documentation to prove feasibility for intended features - Yuchen
+* Iterate low fidelity prototype based on users’ feedback - Ye
+* Study Arduino - Yuchen
+
+**Survey for build the application:**
+
+1. Do you like do sports?
 https://docs.google.com/forms/d/e/1FAIpQLSeylkSJEorTTXYwRziWub_Ss6KS5n7eeJqyUphIkGAv8FiI2A/viewform?usp=sf_link
 
-### 2.What do you think the ideal fitness app would be like?
+2. What do you think the ideal fitness app would be like?
 https://docs.google.com/forms/d/e/1FAIpQLSc3gW4llEjFO13SExXGsEysxFpsvi618aGgFhipa7AXEWCoJg/viewform?usp=sf_link
 
-### 3. What kind of pets do you want to have?
+3. What kind of pets do you want to have?
 https://docs.google.com/forms/d/e/1FAIpQLSeqF3y1vZmPzxFN_kqPZKL8jhrIvpAI840oIHs0R2TRHlWrfw/viewform?usp=sf_link
 
 
 # Phase 2
 
 TO DO BEFORE STAND UP 2
-1. Style guide finished - Ye
-2. Low-fidelity user testing – Ruoran & Fan
-3. Analyze surveys – Ruoran & Fan
-4. Analyze interviews - Yuchen
-5. Iterate on low-fidelity prototype – Ye
-6. Arduino connecting - Yuchen
+* Style guide finished - Ye
+* Low-fidelity user testing – Ruoran & Fan
+* Analyze surveys – Ruoran & Fan
+* Analyze interviews - Yuchen
+* Iterate on low-fidelity prototype – Ye
+* Arduino connecting - Yuchen
 
 
 
