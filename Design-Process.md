@@ -39,8 +39,12 @@ TO DO BEFORE STAND UP 2
 * Low-fidelity user testing – Ruoran & Fan
 * Analyze surveys – Ruoran & Fan
 * Analyze interviews - Yuchen
-* Iterate on low-fidelity prototype – Ye
+* Iterate on low fidelity prototype – Ye
 * Arduino connecting - Yuchen
+
+Style Guide
+A style guide is a set of standards for the design of the SportsLife application, either for general use or for specifically with the application. A brand style guide takes the heart and soul of SportsLife and translates it into design. 
+
 
 
 
