@@ -93,7 +93,7 @@ Participants was asked to use the prototype to do the test.
 **Evaluation Analysis**
 
 
-### Style Guide
+## Style Guide
 A style guide is a set of standards for the design of the SportsLife application, either for general use or for specifically with the application. A brand style guide takes the heart and soul of SportsLife and translates it into design. 
 
 Color Palette
