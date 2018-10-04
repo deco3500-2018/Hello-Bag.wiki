@@ -35,26 +35,26 @@ https://docs.google.com/forms/d/e/1FAIpQLSeqF3y1vZmPzxFN_kqPZKL8jhrIvpAI840oIHs0
 # Phase 2
 
 TO DO BEFORE STAND UP 2
-* Style guide finished - Ye
-* Low-fidelity user testing – Ruoran & Fan
-* Analyze surveys – Ruoran & Fan
-* Analyze interviews - Yuchen
-* Iterate on low fidelity prototype – Ye
-* Arduino connecting - Yuchen
+* * Style guide finished - Ye
+* * Low-fidelity user testing – Ruoran & Fan
+* * Analyze surveys – Ruoran & Fan
+* * Analyze interviews - Yuchen
+* * Iterate on low fidelity prototype – Ye
+* * Arduino connecting - Yuchen
 
 ### Style Guide
 A style guide is a set of standards for the design of the SportsLife application, either for general use or for specifically with the application. A brand style guide takes the heart and soul of SportsLife and translates it into design. 
 
-### Color Palette
-Color #1: #935daa
-Color #2: #f3b442
-Color #3: #4132bc
-Color #4: #583576
-Color #5: #6aabbf
+Color Palette
+* Color #1: #935daa
+* Color #2: #f3b442
+* Color #3: #4132bc
+* Color #4: #583576
+* Color #5: #6aabbf
 
-### Font Family
-Font Family Headers: Arial; Bold
-Font Family Body: Arial; Regular
+Font Family
+* Font Family Headers: Arial; Bold
+* Font Family Body: Arial; Regular
 
 ### Iconography
 
