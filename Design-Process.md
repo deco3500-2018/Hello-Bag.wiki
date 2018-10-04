@@ -42,25 +42,9 @@ TO DO BEFORE STAND UP 2
 * Iterate on low fidelity prototype – Ye
 * Arduino connecting - Yuchen
 
-### Style Guide
-A style guide is a set of standards for the design of the SportsLife application, either for general use or for specifically with the application. A brand style guide takes the heart and soul of SportsLife and translates it into design. 
-
-Color Palette
-* Color #1: #935daa
-* Color #2: #f3b442
-* Color #3: #4132bc
-* Color #4: #583576
-* Color #5: #6aabbf
-
-Font Family
-* Font Family Headers: Arial; Bold
-* Font Family Body: Arial; Regular
-
-### Iconography
 
 
-
-### Testing plan
+##  Testing plan
 
 Application name: SportsLife
 Feature team name: Hello bag
@@ -107,6 +91,23 @@ Participants was asked to use the prototype to do the test.
 8.	Thanks for tester.
 
 **Evaluation Analysis**
+
+
+### Style Guide
+A style guide is a set of standards for the design of the SportsLife application, either for general use or for specifically with the application. A brand style guide takes the heart and soul of SportsLife and translates it into design. 
+
+Color Palette
+* Color #1: #935daa
+* Color #2: #f3b442
+* Color #3: #4132bc
+* Color #4: #583576
+* Color #5: #6aabbf
+
+Font Family
+* Font Family Headers: Arial; Bold
+* Font Family Body: Arial; Regular
+
+### Iconography
 
 
 
