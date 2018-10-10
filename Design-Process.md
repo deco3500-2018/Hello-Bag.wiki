@@ -137,8 +137,11 @@ Participants was asked to use the prototype to do the test.
 **Evaluation Analysis**
 
 Through the testing, that was get feedback form testers.
+
 Testers can identification the functions clearly and through keep doing sports to keep pets function was popular in female users. However, as the function part, users are difficult to understand how to through doing sports to keep pets. So the function about the market - where can use the virtual currency to buy the food for pets to make the pets up level and keep live will add in the application.
+
 As only has the low fatality prototype to doing test, getting virtual currency through doing sports was not shown in prototype, so that was difficult to test. The UI style was clearly and use the bright color, that was a part of which is great.
+
 However, the ranking part was not really clearly, some of the testers mentioned they do not know the ranking follow which data. That need to change in further improve. The ranking will clearly make through the level of the pets.
 
 
