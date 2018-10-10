@@ -56,34 +56,34 @@ Since our idea is to make a fitness app, we need to investigate people's views o
 4.	What do you think are the advantages of the fitness app you've used? (For people who have used any fitness apps only)
 5.	What do you think are the disadvantages of the fitness app you've used? (For people who have used any fitness apps only)
 
-According to the survey, 81.3% of the respondents have used fitness apps, while only 18.7% have used them. It can be said that fitness apps have a very large user base. At the same time, due to the large number of users, the questionnaire is more convincing. For the second question, there are 18.8% testers use fitness app less than one month. Exclude some people that never used any fitness app, there are still 62.4% testers who use fitness app longer than one month. Thus their feedback are very credible.
+According to the survey, 81.3% of the respondents have used fitness apps, while only 18.7% have not used them. It can be said that fitness apps have a very large user base. At the same time, due to the large number of users, the questionnaire is more convincing. For the second question, there are 18.8% testers who have used fitness app for less than one month. Exclude some people that never used any fitness app, there are still 62.4% testers who have used fitness app for longer than one month. Thus their feedbacks are very credible.
 
-For people who have not used and fitness app, we asked them about their ideal app. Most of them prefer a simple app with basic functions like recording information. If possible, focus more on how to encourage users to do exercise rather than provide professional knowledges. Some of them said that, they are just lazy to do exercise so if the app would encourage them to move, there should something worthy.
+For people who have not used any fitness app, we asked them about their ideal app. Most of them prefer a simple app with basic functions like recording information. If possible, focus more on how to encourage users to do exercise rather than provide professional knowledge. Some of them said that they are just lazy to do exercise so if the app would encourage them to move, there should something worthy.
 
 
 
 **Which pet do users like?**
 
-As our concept is combining a pet game with normal fitness applications, we want to use pet to attract people to keep exercise, it is important to know which kind of pet do people like and whether these pets can encourage people to keep exercise. Thus, during last round of user testing, we asked our target users five questions about pets. These questions are:
+As our concept is combining a pet game with normal fitness applications, we want to use pet to attract people to keep exercise, it is important to know which kind of pet do people like and whether these pets can encourage people to keep exercise. Thus, during the last round of user testing, we asked our target users five questions about pets. These questions are:
 1.	What is your gender?
 2.	Do you have a pet in real world? If have, what pets?
 3.	Which style of virtual pet do you want to have?
 4.	Do you prefer to have an existing animal as a pet or an imaginary one?
 5.	If you prefer to have a existing animal as a pet, which one do you want to have?
 
-The first question was set up to know whether there is a big difference between male and female users’ choice. If necessary, we would consider making various modes for different gender. The third to fifth questions were set up to know which kind of animal do people like, these questions concerned animal species and aesthetics styles. 
+The first question was set up to know whether there is a big difference between male and female users’ choice. If necessary, we would consider making various modes for different genders. The third to fifth questions were set up to know which kind of animal do people like, these questions concerned animal species and aesthetics styles. 
 
-In this round of testing, there were 16 users participated our user test, and 7 people are female, 9 people are male. The test results are shown as below:
+In this round of testing, there were 16 users participated in our user test, and 7 people are female, 9 people are male. The test results are shown below:
  
  
    
 From the general angle, most people (56.3%) do not have a pet, 62.5% of people like cute and cool animals, but the people who like curious and stupid animals also occupied 37.6%. The number of people who like existing animals and imaginary pets are very similar (46.2% and 53.8%), people’s favorite animals are cat and dog, the people who like these two animals occupied 37.5%, other people’s favorite animals are very different, means everyone has their own choice about favorite animal. 
 
-However, when we were analyzing every individual response, we found there are some obvious differences between male and female user’s choice. For female users, cute animals are most popular, but the people who like it them only occupied 42.85%, the people who like stupid and curious animals occupied 57.15%, none of female users like cool animals. About aesthetics styles, most of female users (72%) like existing animals 
+However, when we were analyzing every individual response, we found there are some obvious differences between male and female user’s choice. For female users, cute animals are most popular, but the people who like it only occupied 42.85%, the people who like stupid and curious animals occupied 57.15%, none of female users like cool animals. About aesthetics styles, most of female users (72%) like existing animals 
 
-For male users, cute and cool animals are most popular, 78% of male users like there two kinds of animals, and 66.6% male users like imaginary pets.
+For male users, cute and cool animals are the most popular, 78% of male users like there two kinds of animals, and 66.6% male users like imaginary pets.
 
-About favorite animal species, there is not an obvious difference between male and female users, their favorite animals are dog and cat, it is also same with the general statistic result. 
+About favorite animal species, there is not an obvious difference between male and female users, their favorite animals are dog and cat, it is also the same with the general statistic result. 
 
 
 
