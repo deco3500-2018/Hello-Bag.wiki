@@ -34,9 +34,18 @@ https://docs.google.com/forms/d/e/1FAIpQLSeqF3y1vZmPzxFN_kqPZKL8jhrIvpAI840oIHs0
 ## **Data Analysis**
 **Do you like do sports?**
 
-Based on the survey results, it's easy to find that more than half of people don't exercise regularly. And there are only 12.5% people do exercise daily. That means, most people do not have a good exercise habit. Meanwhile, According to the survey data, 37.5% people exercise for less than half an hour at a time, and only 18.8 percent of people exercise for more than one hour at a time. Connecting with the exercise they tend to do, and we find that most exercises should be lasted for a long time. However, according to the survey data, they are not good enough to get the time needed for exercise. Irregular and inadequate exercise does not work well, so we want to fix the problem. If we can effectively encourage people to do exercise regularly, it's very helpful for them.
+This questionnaire is used to survey people's exercise situation and find out the factors that can motivate them to exercise. There are several questions in our questionnaire survey, they are:
+1.	Do you do exercise as usual?
+2.	How long do you do exercise each time?
+3.	How long do you do exercise each time?
+4.	What kind of exercise do you like to do?
+5.	Do you think you can keep doing exercise daily?
+6.	What method do you think will encourage you to do exercise?
 
-To find a true strategy to encourage people to do exercise regularly, we do some interviews about people’s willing about what thing can push them to do exercise. There are many different answers, and we collated the respondents' answers and summarized the following points. The most common advice is to give players rewards to encourage them to keep exercising, while others say losing weight or making friends is their motivation. Only a few people don't know what motivates them to exercise. We can't offer financial rewards to users, but we think we can give players rewards in other ways, such as letting players play a small game and exercising to keep the game going.
+Based on the result of first question, we find that there are 60% testers do not do exercise as usual. We can deduce that more than half of people don't exercise regularly. And there are only 12.5% testers do exercise daily. That means, most people do not have a good exercise habit. Meanwhile, According to the survey data, 37.5% people exercise for less than half an hour at a time, and only 18.8 percent of people exercise for more than one hour at a time. Connecting with the exercise they tend to do, and we find that most exercises should be lasted for a long time, such as running, playing ball and swimming. However, according to the survey data, they do not take enough time to do exercise. Irregular and inadequate exercise does not work well, so we want to fix the problem. If we can effectively encourage people to do exercise regularly, it's very helpful for them.
+
+To find a true strategy to encourage people to do exercise regularly, we do some interviews about people’s willing about what thing can push them to do exercise. There are many different answers, and we collated the respondents' answers and summarized the following points. The most common advice is to give players rewards to encourage them to keep exercising, while others say losing weight or making friends is their motivation. Only a few people don't know what motivates them to exercise. However, we can't offer financial rewards to users, but we think we can give players rewards in other ways, such as letting them play a small game or keeping an electronic pet and they need to exercise to keep the game going or keep the pet alive.
+
 
 **Which pet do users like?**
 
