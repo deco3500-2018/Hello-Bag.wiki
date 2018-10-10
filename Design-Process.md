@@ -38,6 +38,29 @@ Based on the survey results, it's easy to find that more than half of people don
 
 To find a true strategy to encourage people to do exercise regularly, we do some interviews about people’s willing about what thing can push them to do exercise. There are many different answers, and we collated the respondents' answers and summarized the following points. The most common advice is to give players rewards to encourage them to keep exercising, while others say losing weight or making friends is their motivation. Only a few people don't know what motivates them to exercise. We can't offer financial rewards to users, but we think we can give players rewards in other ways, such as letting players play a small game and exercising to keep the game going.
 
+**Which pet do users like?**
+
+As our concept is combining a pet game with normal fitness applications, we want to use pet to attract people to keep exercise, it is important to know which kind of pet do people like and whether these pets can encourage people to keep exercise. Thus, during last round of user testing, we asked our target users five questions about pets. These questions are:
+1.	What is your gender?
+2.	Do you have a pet in real world? If have, what pets?
+3.	Which style of virtual pet do you want to have?
+4.	Do you prefer to have an existing animal as a pet or an imaginary one?
+5.	If you prefer to have a existing animal as a pet, which one do you want to have?
+
+The first question was set up to know whether there is a big difference between male and female users’ choice. If necessary, we would consider making various modes for different gender. The third to fifth questions were set up to know which kind of animal do people like, these questions concerned animal species and aesthetics styles. 
+
+In this round of testing, there were 16 users participated our user test, and 7 people are female, 9 people are male. The test results are shown as below:
+ 
+ 
+   
+From the general angle, most people (56.3%) do not have a pet, 62.5% of people like cute and cool animals, but the people who like curious and stupid animals also occupied 37.6%. The number of people who like existing animals and imaginary pets are very similar (46.2% and 53.8%), people’s favorite animals are cat and dog, the people who like these two animals occupied 37.5%, other people’s favorite animals are very different, means everyone has their own choice about favorite animal. 
+
+However, when we were analyzing every individual response, we found there are some obvious differences between male and female user’s choice. For female users, cute animals are most popular, but the people who like it them only occupied 42.85%, the people who like stupid and curious animals occupied 57.15%, none of female users like cool animals. About aesthetics styles, most of female users (72%) like existing animals 
+
+For male users, cute and cool animals are most popular, 78% of male users like there two kinds of animals, and 66.6% male users like imaginary pets.
+
+About favorite animal species, there is not an obvious difference between male and female users, their favorite animals are dog and cat, it is also same with the general statistic result. 
+
 
 
 
