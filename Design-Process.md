@@ -135,6 +135,10 @@ Participants was asked to use the prototype to do the test.
 8.	Thanks for tester.
 
 **Evaluation Analysis**
+Through the testing, that was get feedback form testers.
+Testers can identification the functions clearly and through keep doing sports to keep pets function was popular in female users. 
+As only has the low fatality prototype to doing test, getting virtual currency through doing sports was not shown in prototype, so that was difficult to test. The UI style was clearly and use the bright color, that was a part of which is great.
+However, the ranking part was not really clearly, some of the testers mentioned they do not know the ranking follow which data. That need to change in further improve. The ranking will clearly make through the level of the pets.
 
 
 ## Style Guide
