@@ -34,9 +34,33 @@ https://docs.google.com/forms/d/e/1FAIpQLSeqF3y1vZmPzxFN_kqPZKL8jhrIvpAI840oIHs0
 ## **Data Analysis**
 **Do you like do sports?**
 
-Based on the survey results, it's easy to find that more than half of people don't exercise regularly. And there are only 12.5% people do exercise daily. That means, most people do not have a good exercise habit. Meanwhile, According to the survey data, 37.5% people exercise for less than half an hour at a time, and only 18.8 percent of people exercise for more than one hour at a time. Connecting with the exercise they tend to do, and we find that most exercises should be lasted for a long time. However, according to the survey data, they are not good enough to get the time needed for exercise. Irregular and inadequate exercise does not work well, so we want to fix the problem. If we can effectively encourage people to do exercise regularly, it's very helpful for them.
+This questionnaire is used to survey people's exercise situation and find out the factors that can motivate them to exercise. There are several questions in our questionnaire survey, they are:
+1.	Do you do exercise as usual?
+2.	How long do you do exercise each time?
+3.	How long do you do exercise each time?
+4.	What kind of exercise do you like to do?
+5.	Do you think you can keep doing exercise daily?
+6.	What method do you think will encourage you to do exercise?
 
-To find a true strategy to encourage people to do exercise regularly, we do some interviews about people’s willing about what thing can push them to do exercise. There are many different answers, and we collated the respondents' answers and summarized the following points. The most common advice is to give players rewards to encourage them to keep exercising, while others say losing weight or making friends is their motivation. Only a few people don't know what motivates them to exercise. We can't offer financial rewards to users, but we think we can give players rewards in other ways, such as letting players play a small game and exercising to keep the game going.
+Based on the result of first question, we find that there are 60% testers do not do exercise as usual. We can deduce that more than half of people don't exercise regularly. And there are only 12.5% testers do exercise daily. That means, most people do not have a good exercise habit. Meanwhile, According to the survey data, 37.5% people exercise for less than half an hour at a time, and only 18.8 percent of people exercise for more than one hour at a time. Connecting with the exercise they tend to do, and we find that most exercises should be lasted for a long time, such as running, playing ball and swimming. However, according to the survey data, they do not take enough time to do exercise. Irregular and inadequate exercise does not work well, so we want to fix the problem. If we can effectively encourage people to do exercise regularly, it's very helpful for them.
+
+To find a true strategy to encourage people to do exercise regularly, we do some interviews about people’s willing about what thing can push them to do exercise. There are many different answers, and we collated the respondents' answers and summarized the following points. The most common advice is to give players rewards to encourage them to keep exercising, while others say losing weight or making friends is their motivation. Only a few people don't know what motivates them to exercise. However, we can't offer financial rewards to users, but we think we can give players rewards in other ways, such as letting them play a small game or keeping an electronic pet and they need to exercise to keep the game going or keep the pet alive.
+
+
+**What do you think the ideal fitness app would be like?**
+
+Since our idea is to make a fitness app, we need to investigate people's views on existing apps on the market, find out the advantages for reference, and focus on improving the disadvantages. We have the following questions:
+1.	Have you ever used any fitness app?
+2.	How long have you been using the fitness APP?
+3.	What would your ideal fitness app look like? What function would you like it to have, or how would it motivate you to exercise? (For people who never used any fitness apps only)
+4.	What do you think are the advantages of the fitness app you've used? (For people who have used any fitness apps only)
+5.	What do you think are the disadvantages of the fitness app you've used? (For people who have used any fitness apps only)
+
+According to the survey, 81.3% of the respondents have used fitness apps, while only 18.7% have used them. It can be said that fitness apps have a very large user base. At the same time, due to the large number of users, the questionnaire is more convincing. For the second question, there are 18.8% testers use fitness app less than one month. Exclude some people that never used any fitness app, there are still 62.4% testers who use fitness app longer than one month. Thus their feedback are very credible.
+
+For people who have not used and fitness app, we asked them about their ideal app. Most of them prefer a simple app with basic functions like recording information. If possible, focus more on how to encourage users to do exercise rather than provide professional knowledges. Some of them said that, they are just lazy to do exercise so if the app would encourage them to move, there should something worthy.
+
+
 
 **Which pet do users like?**
 
@@ -126,6 +150,14 @@ Participants was asked to use the prototype to do the test.
 8.	Thanks for tester.
 
 **Evaluation Analysis**
+
+Through the testing, that was get feedback form testers.
+
+Testers can identification the functions clearly and through keep doing sports to keep pets function was popular in female users. However, as the function part, users are difficult to understand how to through doing sports to keep pets. So the function about the market - where can use the virtual currency to buy the food for pets to make the pets up level and keep live will add in the application.
+
+As only has the low fatality prototype to doing test, getting virtual currency through doing sports was not shown in prototype, so that was difficult to test. The UI style was clearly and use the bright color, that was a part of which is great.
+
+However, the ranking part was not really clearly, some of the testers mentioned they do not know the ranking follow which data. That need to change in further improve. The ranking will clearly make through the level of the pets.
 
 
 ## Style Guide
