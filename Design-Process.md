@@ -56,9 +56,11 @@ Since our idea is to make a fitness app, we need to investigate people's views o
 4.	What do you think are the advantages of the fitness app you've used? (For people who have used any fitness apps only)
 5.	What do you think are the disadvantages of the fitness app you've used? (For people who have used any fitness apps only)
 
-According to the survey, 81.3% of the respondents have used fitness apps, while only 18.7% have not used them. It can be said that fitness apps have a very large user base. At the same time, due to the large number of users, the questionnaire is more convincing. For the second question, there are 18.8% testers who have used fitness app for less than one month. Exclude some people that never used any fitness app, there are still 62.4% testers who have used fitness app for longer than one month. Thus their feedbacks are very credible.
+According to the survey, 81.3% of the respondents have used fitness apps, while only 18.7% have not used them. It can be said that fitness apps have a very large user base. At the same time, due to the large number of users, the questionnaire is more convincing. For the second question, there are 18.8% testers who have used fitness app for less than one month. Exclude some people that never used any fitness app, there are still 62.4% testers who have used fitness app for longer than one month. Thus their feedback are very credible.
 
 For people who have not used any fitness app, we asked them about their ideal app. Most of them prefer a simple app with basic functions like recording information. If possible, focus more on how to encourage users to do exercise rather than provide professional knowledge. Some of them said that they are just lazy to do exercise so if the app would encourage them to move, there should something worthy.
+
+For people who have used fitness app, many testers think they are convenience because no need to find a coach to teach you how to do exercise. Some people also mention the remind function, this is also a good motivation for people. However, they think the biggest problem of existing apps are lacking of motivation, only provide professional knowledge to users and tell them what exercise should they do. These kind of apps may be suitable for people who are willing to do exercise consciously, but for people who are lazy, it does not works. Therefore, this is the direction that we need to focus on and improve.
 
 
 
