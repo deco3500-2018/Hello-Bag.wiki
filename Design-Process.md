@@ -153,14 +153,18 @@ Participants was asked to use the prototype to do the test.
 
 **Evaluation Analysis**
 
-Through the testing, that was get feedback form testers.
+Through the testing, there are feedback we acquired from testers
 
-Testers can identification the functions clearly and through keep doing sports to keep pets function was popular in female users. However, as the function part, that was no function to show the pet state in the application, the pet state need to add in the pet page, that can show the level state and pet food and water state, like how many food need for up the level of the pet. To make the keep pet function more interesting, that may need to add the function for users to choice the different pets, that can cater to different gender users and different age group users. For make application more motivate users to doing sports through keep pets.
-Also, users are difficult to understand how to through doing sports to keep pets. Through doing exercise to get the food or water for pets was make user confusion. So the function about the market - where can use the virtual currency to buy the food for pets to make the pets up level and keep live will add in the application. For the keep pet function, that need add more function to make the pets has more interaction. Like to show the emotion of the pet to mention users keep doing exercise. 
+According to our observation, testers can easy to understand the main function that we have, which is keeping virtual pets by keeping doing exercise. However, there are no pet information and state in the pet page, there is only a progress bar to show users about the progress of their task for that day. Users cannot get more information about the pet like the level of the pet, how hungry or thirsty the pet is. To make the main function of our app more interesting, we may provide various pets for users so that people of different genders and ages have better choice.
 
-As only has the low fatality prototype to doing test, getting virtual currency through doing sports was not shown in prototype, so that was difficult to test. The UI style was clearly and use the bright color, that was a part of which is great.
+In addition, considering that people may feel confuse about how to gain food or water through doing sports. The market of the app is provided. It also comes with gold coins as the virtual currency for the app. People can earn gold coins by doing sports and use them to buy things to keep their virtual pets when they want. Meanwhile, we consider about to give users a few virtual coins trough daily check. They will get incremental gold coins by checking in daily without interruption. And we set a daily check-in period of 7 days that means incremental trend will only last for 7 days. For the eighth day they insist, it turns to next period. By this way, people are encouraged to exercise every day and they can do a simple plan for the next 7 days.
 
-However, the ranking part was not really clearly, some of the testers mentioned they do not know the ranking follow which data. That need to change in further improve. The ranking will clearly make through the level of the pets.
+To make pets are more interactive, we are considering about some sentence what pets say to users. For example, when pets are hungry, users will see “Master, I am hungry… ” . And when pets are in a good state, tell some encouraging words to motivate users. Through text interaction, guide users to the feelings of virtual pets and let them have a sense of achievement by keeping pets.
+
+Through the survey, we learned that our ranking is not particularly clear. Some testers mentioned that they are confused about the basis of the ranking. This part should be improved and we will make the ranking list clearer and more specific. 
+
+It's worth mentioning that our user interface is good. It has a clear layout with bright color so that people can use it easily.
+
 
 
 ## Style Guide
