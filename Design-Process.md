@@ -196,9 +196,13 @@ Through group discussion and continuous improvement, we have produced the final 
 ## User Evaluation
 
 **Photo of testing**
+
+
 ![](https://github.com/deco3500-2018/Hello-Bag/blob/master/photoOfTesting(1).jpg)
 ![](https://github.com/deco3500-2018/Hello-Bag/blob/master/photoOfTesting(2).jpg)
 ![](https://github.com/deco3500-2018/Hello-Bag/blob/master/photoOfTesting(3).jpg)
+
+
 **Observation** 
 
 After connecting a series of devices, the tester donned shoes that were attached to a tin foil ring. Then he click the “start” button on the app and started jogging. As the adhesive of the tape is not good enough and the tin foil cannot stick well on the floor, the tester cannot make large movements, but this does not affect the test results. As the test subjects ran, the exercise value of users on the app continued to increase. After a while, the motion is full, and a prompt for today's task pops up on the app. Meanwhile, gold, as a reward for completing the task, is distributed to the player's account. After that, the tester use these gold to buy stuffs that the pet need. 
@@ -216,6 +220,8 @@ No.
 2.	Clearer user guidance.
 
 **Photo of the app**
+
+
 ![](https://github.com/deco3500-2018/Hello-Bag/blob/master/photoOfApp(1).jpg)
 ![](https://github.com/deco3500-2018/Hello-Bag/blob/master/photoOfApp(2).jpg)
 ![](https://github.com/deco3500-2018/Hello-Bag/blob/master/photoOfApp(3).jpg)
