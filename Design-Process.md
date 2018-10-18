@@ -214,3 +214,7 @@ No.
 **New refine requirements** 
 1.	Pictures of animals in different states can be improved to make it more vivid, interactive, and even consider using animation and adding voice.
 2.	Clearer user guidance.
+
+**Photo of the app**
+
+
