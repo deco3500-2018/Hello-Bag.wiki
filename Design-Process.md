@@ -25,7 +25,7 @@ On the stand-up 1, we demonstrated the first version of our low fidelity prototy
 * Analyzing interview result - Ruoran
 * Iterate low fidelity prototype based on users’ feedback(results of the online survey and interviews) - Ye
 * Study Arduino and other technologies for high fidelity prototype - Yuchen
-* Style guide
+* Style guide -Ye
 
 **Online Surveys for understanding user requirements:**
 
@@ -101,6 +101,27 @@ From the online surveys result, we got a more complete understanding of users' r
 
 
 # Phase 2
+
+**Stan-up 2:**
+
+At the start our project, we were suggested to use Arduino to finish a physical interaction system for our prototype, the potential functions of this part include:
+
+* Blinking bulbs which can inform users the state of the pet
+* Playing pet's voice
+* A vibration sensor which can detect the exercise status of users  
+
+But after we learnt how to use Arduino, we found we will need to use jumplines to connect every compinent of Arduino, and if we want to detect user's motions through using vibration sensor, the user will need to hold on the entire Arduino board to do exercise, we think it might affect user's experience. Thus, we asked suggestions from the lecturer, the lecturer expressed that actually it is not necessary for us to use Arduino, at this stage of our project, make our pet more attractive for users should be the prior task. 
+
+**To do after stand-up 2:**
+
+* Poster and additional promotional material - Ye
+* More attractive pets images and images for high fidelity prototype - Ye
+* High fidelity prototype - Yuchen
+* Github management - Ruoran
+* User test and evaluation  - Fan & Yuchen
+* Summary - Fan
+* User scenarios & workflow - Ye
+* Video - Fan & Yuchen
 
 ##  Testing plan
 
@@ -184,26 +205,7 @@ Font Family
 
 Iconography
 
-**Stan-up 2:**
 
-At the start our project, we were suggested to use Arduino to finish a physical interaction system for our prototype, the potential functions of this part include:
-
-* Blinking bulbs which can inform users the state of the pet
-* Playing pet's voice
-* A vibration sensor which can detect the exercise status of users  
-
-But after we learnt how to use Arduino, we found we will need to use jumplines to connect every compinent of Arduino, and if we want to detect user's motions through using vibration sensor, the user will need to hold on the entire Arduino board to do exercise, we think it might affect user's experience. Thus, we asked suggestions from the lecturer, the lecturer expressed that actually it is not necessary for us to use Arduino, at this stage of our project, make our pet more attractive for users should be the prior task. 
-
-**To do after stand-up 2:**
-
-Poster and additional promotional material - Ye
-More attractive pets images and images for high fidelity prototype - Ye
-High fidelity prototype - Yuchen
-Github management - Ruoran
-User test and evaluation  - Fan & Yuchen
-Summary - Fan
-User scenarios & workflow - Ye
-Video - Fan & Yuchen
   
 
 
