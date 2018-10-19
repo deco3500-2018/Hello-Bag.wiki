@@ -4,19 +4,14 @@
 * Think about problem space and user requirements
 * Think about how we can satisfy user requirements with innovative methods  
 
-
-**Prototype:**
-* Finish the low fidelity prototype
-* Study Arduino for future prototype
-
-
 **Potential Tasks to do before Stand-Up 1:**
 
-* Conclude user requirements based on background research 
+* Conclude user requirements based on domain research 
 * Refine our concepts based on user requirements
 * Trying to make a low fidelity prototype for our concept
 
 **Stand-up 1**
+
 Before stand-up 1, we refined our concept based on the findings of background research, and finished our first prototype.
 On the stand-up 1, we demonstrated the first version of our low fidelity prototype and told our concept to tutors, tutors expressed that they thought our concept may be executable, but the design of some parts is lack of the support of user research, such as we did not sure which kind of pet the user would like, but we choose to use cat to be the pet. We think the most important feedback from stand-up 1 is it made us know we did not understand user requirements in some areas, we need to do further user research.
 
