@@ -10,7 +10,13 @@
 * Study Arduino for future prototype
 
 
-**Potential Tasks to do before Stand Up 2:**
+**Potential Tasks to do before Stand-Up 1:**
+Conclude user requirements based on background research 
+Refine our concepts based on user requirements
+Trying to make a low fidelity prototype for our concept
+
+**Stand-up 1**
+On the stand-up 1, we demonstrated the first version of our low fidelity prototype and told our concept to tutors, tutors expressed they have thought our concept may be executable, but the design of some parts is lack of the support of user research, 
 * Modify low fidelity prototype based on tutor’s feedback  - Ye
 * Create interview plan - Fan & Ruoran
 * Create online survey form - Fan & Ruoran
