@@ -17,10 +17,10 @@
 * Trying to make a low fidelity prototype for our concept
 
 **Stand-up 1**
-
+Before stand-up 1, we refined our concept based on the findings of background research, and finished our first prototype.
 On the stand-up 1, we demonstrated the first version of our low fidelity prototype and told our concept to tutors, tutors expressed that they thought our concept may be executable, but the design of some parts is lack of the support of user research, such as we did not sure which kind of pet the user would like, but we choose to use cat to be the pet. We think the most important feedback from stand-up 1 is it made us know we did not understand user requirements in some areas, we need to do further user research.
 
-**Potential tasks before stand-up 2**
+**To do before stand-up 2**
 
 * Modify low fidelity prototype based on tutor’s feedback - Ye
 * Create interview plan(for testing low fidelity prototype) - Fan & Ruoran
@@ -30,6 +30,7 @@ On the stand-up 1, we demonstrated the first version of our low fidelity prototy
 * Analyzing interview result - Ruoran
 * Iterate low fidelity prototype based on users’ feedback(results of the online survey and interviews) - Ye
 * Study Arduino and other technologies for high fidelity prototype - Yuchen
+* Style guide
 
 **Online Surveys for understanding user requirements:**
 
@@ -98,21 +99,13 @@ For male users, cute and cool animals are the most popular, 78% of male users li
 
 About favorite animal species, there is not an obvious difference between male and female users, their favorite animals are dog and cat, it is also the same with the general statistic result. 
 
+
 **Conclusion**
+
 From the online surveys result, we got a more complete understanding of users' requirements. People think the most important factors of making people insist on exercising are motivation(such as loose weight) and making friends, motivations give them targets to do exercise and friends would be the people who can "supervise" and encourage them. Thus, we plan to keep the functions of ranking and adding friends on the prototype. Except this, we found that for both male and female users, their favorite pets both are cats and dogs, so we will use these two animals to be the pets in our prototype.   
 
 
 # Phase 2
-
-TO DO BEFORE STAND UP 2
-* Style guide finished - Ye
-* Low-fidelity user testing – Ruoran & Fan
-* Analyze surveys – Ruoran & Fan
-* Analyze interviews - Yuchen
-* Iterate on low fidelity prototype – Ye
-* Arduino connecting - Yuchen
-
-
 
 ##  Testing plan
 
@@ -195,6 +188,28 @@ Font Family
 * Font Family Body: Arial; Regular
 
 Iconography
+
+**Stan-up 2:**
+
+At the start our project, we were suggested to use Arduino to finish a physical interaction system for our prototype, the potential functions of this part include:
+
+* Blinking bulbs which can inform users the state of the pet
+* Playing pet's voice
+* A vibration sensor which can detect the exercise status of users  
+
+But after we learnt how to use Arduino, we found we will need to use jumplines to connect every compinent of Arduino, and if we want to detect user's motions through using vibration sensor, the user will need to hold on the entire Arduino board to do exercise, we think it might affect user's experience. Thus, we asked suggestions from the lecturer, the lecturer expressed that actually it is not necessary for us to use Arduino, at this stage of our project, make our pet more attractive for users should be the prior task. 
+
+**To do after stand-up 2:**
+
+Poster and additional promotional material - Ye
+More attractive pets images and images for high fidelity prototype - Ye
+High fidelity prototype - Yuchen
+Github management - Ruoran
+User test and evaluation  - Fan & Yuchen
+Summary - Fan
+User scenarios & workflow - Ye
+Video - Fan & Yuchen
+  
 
 
 
