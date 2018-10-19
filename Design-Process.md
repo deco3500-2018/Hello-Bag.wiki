@@ -11,22 +11,27 @@
 
 
 **Potential Tasks to do before Stand-Up 1:**
-Conclude user requirements based on background research 
-Refine our concepts based on user requirements
-Trying to make a low fidelity prototype for our concept
+
+* Conclude user requirements based on background research 
+* Refine our concepts based on user requirements
+* Trying to make a low fidelity prototype for our concept
 
 **Stand-up 1**
-On the stand-up 1, we demonstrated the first version of our low fidelity prototype and told our concept to tutors, tutors expressed they have thought our concept may be executable, but the design of some parts is lack of the support of user research, 
-* Modify low fidelity prototype based on tutor’s feedback  - Ye
-* Create interview plan - Fan & Ruoran
-* Create online survey form - Fan & Ruoran
-* Conduct user test - All
-* Documentation of intended features - Yuchen
-* Documentation to prove feasibility for intended features - Yuchen
-* Iterate low fidelity prototype based on users’ feedback - Ye
-* Study Arduino - Yuchen
 
-**Survey for build the application:**
+On the stand-up 1, we demonstrated the first version of our low fidelity prototype and told our concept to tutors, tutors expressed that they thought our concept may be executable, but the design of some parts is lack of the support of user research, such as we did not sure which kind of pet the user would like, but we choose to use cat to be the pet. We think the most important feedback from stand-up 1 is it made us know we did not understand user requirements in some areas, we need to do further user research.
+
+**Potential tasks before stand-up 2**
+
+* Modify low fidelity prototype based on tutor’s feedback - Ye
+* Create interview plan(for testing low fidelity prototype) - Fan & Ruoran
+* Create online survey form(for knowing user requirement) - Fan & Ruoran
+* Conduct user test - All people
+* Analyzing the online survey result - Fan & Yuchen
+* Analyzing interview result - Ruoran
+* Iterate low fidelity prototype based on users’ feedback(results of the online survey and interviews) - Ye
+* Study Arduino and other technologies for high fidelity prototype - Yuchen
+
+**Online Surveys for understanding user requirements:**
 
 1. Do you like do sports?
 https://docs.google.com/forms/d/e/1FAIpQLSeylkSJEorTTXYwRziWub_Ss6KS5n7eeJqyUphIkGAv8FiI2A/viewform?usp=sf_link
@@ -37,7 +42,7 @@ https://docs.google.com/forms/d/e/1FAIpQLSc3gW4llEjFO13SExXGsEysxFpsvi618aGgFhip
 3. What kind of pets do you want to have?
 https://docs.google.com/forms/d/e/1FAIpQLSeqF3y1vZmPzxFN_kqPZKL8jhrIvpAI840oIHs0R2TRHlWrfw/viewform?usp=sf_link
 
-## **Data Analysis**
+## **Data Analysis of online surveys**
 **Do you like do sports?**
 
 This questionnaire is used to survey people's exercise situation and find out the factors that can motivate them to exercise. There are several questions in our questionnaire survey, they are:
