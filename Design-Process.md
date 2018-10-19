@@ -98,7 +98,8 @@ For male users, cute and cool animals are the most popular, 78% of male users li
 
 About favorite animal species, there is not an obvious difference between male and female users, their favorite animals are dog and cat, it is also the same with the general statistic result. 
 
-
+**Conclusion**
+From the online surveys result, we got a more complete understanding of users' requirements. People think the most important factors of making people insist on exercising are motivation(such as loose weight) and making friends, motivations give them targets to do exercise and friends would be the people who can "supervise" and encourage them. Thus, we plan to keep the functions of ranking and adding friends on the prototype. Except this, we found that for both male and female users, their favorite pets both are cats and dogs, so we will use these two animals to be the pets in our prototype.   
 
 
 # Phase 2
