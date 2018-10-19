@@ -10,12 +10,12 @@
 * Refine our concepts based on user requirements
 * Trying to make a low fidelity prototype for our concept
 
-**Stand-up 1**
+**Stand-up 1:**
 
 Before stand-up 1, we refined our concept based on the findings of background research, and finished our first prototype.
 On the stand-up 1, we demonstrated the first version of our low fidelity prototype and told our concept to tutors, tutors expressed that they thought our concept may be executable, but the design of some parts is lack of the support of user research, such as we did not sure which kind of pet the user would like, but we choose to use cat to be the pet. We think the most important feedback from stand-up 1 is it made us know we did not understand user requirements in some areas, we need to do further user research.
 
-**To do before stand-up 2**
+**To do before stand-up 2:**
 
 * Modify low fidelity prototype based on tutor’s feedback - Ye
 * Create interview plan(for testing low fidelity prototype) - Fan & Ruoran
