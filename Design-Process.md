@@ -264,7 +264,7 @@ However, we only implemented basic functions in this concept, and I still have s
 Fan Yu:
 
 * Provide new ideas and new elements for the concept.
-* Prepare speech according to powerpoint.
+* Prepare speech according to power point.
 * Make grammatical corrections to the document.
 * Make questionnaires to investigate the main direction of the concept.
 * Analyze the results of the questionnaire survey.
