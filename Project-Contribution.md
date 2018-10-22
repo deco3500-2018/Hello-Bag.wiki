@@ -21,11 +21,11 @@
 * Create and manage the wiki page.
 
 ### Yuchen Zhou
-Provide new ideas and new elements for the concept.
-Making power point.
-Preparing speech draft.
-Preparing speech.
-Analyze the results of online-survey.
-Making the high fidelity prototype.
-Test the high fidelity prototype.
-Participate in making the video.
+* Provide new ideas and new elements for the concept.
+* Making power point.
+* Preparing speech draft.
+* Preparing speech.
+* Analyze the results of online-survey.
+* Making the high fidelity prototype.
+* Test the high fidelity prototype.
+* Participate in making the video.
