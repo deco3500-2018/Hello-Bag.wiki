@@ -32,3 +32,10 @@
 * Participate in making the video.
 
 ### Ye Yu
+
+* Generating the final concept after literature review
+* Section 3 and 4 of Project Proposal
+* Creating high-fidelity prototype in Adobe XD
+* Creating poster for showcase
+* Creating information flyer for showcase
+
