@@ -258,18 +258,3 @@ To sum up, the original intention of our APP is to promote people to achieve hea
 However, we only implemented basic functions in this concept, and I still have some ideas for future improvement. First, at present, users can only get gold coins for buying items by running and walking, which is too monotonous. In my opinion, special tasks such as push-ups and sit-ups can be added in the future, and more gold coins can be obtained after completing the requirements. Second, users can only interact with virtual pets through basic functions such as feeding, water feeding and cleaning. In the future, we might want to consider adding more interactive ways, and even changing your pet's outfit. Accessorizing can be obtained through special tasks or other channels. Third, the variety of pets and the pictures in different states are not abundant at present, and more pictures or animations can be added in the future to increase the interactivity. Also, we can even think about going from 2D to 3D.
 
 
-
-# 4.0 Project Contributions
-
-Fan Yu:
-
-* Provide new ideas and new elements for the concept.
-* Prepare speech according to power point.
-* Make grammatical corrections to the document.
-* Make questionnaires to investigate the main direction of the concept.
-* Analyze the results of the questionnaire survey.
-* Test the final product.
-* Analyze the test result of final product.
-* Lead and participate in video shooting.
-* Summarize the whole process.
-* Propose improvement Suggestions for future products.
