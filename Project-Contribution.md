@@ -13,14 +13,15 @@
 
 ### Ruoran Zhao
 
-* Creating the origin idea for of the project.
+* Creating the original idea for the project.
 * User testing plan and user testing in phase 2.
 * Improve the proposal idea through phase 2 testing.
-* Collected and summarize the proposal idea and improve idea.
-* Design the origin idea for low fidelity prototype.
+* Collected and summarized the proposal.
+* Design the original idea for low fidelity prototype.
 * Create and manage the wiki page.
 
 ### Yuchen Zhou
+
 * Provide new ideas and new elements for the concept.
 * Making power point.
 * Preparing speech draft.
@@ -29,3 +30,5 @@
 * Making the high fidelity prototype.
 * Test the high fidelity prototype.
 * Participate in making the video.
+
+### Ye Yu
