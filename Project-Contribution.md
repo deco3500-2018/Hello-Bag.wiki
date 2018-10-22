@@ -9,6 +9,7 @@
 * Leading and participating in video shooting for showcase.
 * Summarizing the whole process.
 * Proposing improvement suggestions for future products.
+* Section 6 of Project Proposal
 
 ### Ruoran Zhao
 
@@ -18,6 +19,7 @@
 * Collecting and summarizing the proposal.
 * Providing the original idea for low fidelity prototype.
 * Creating and managing the wiki page.
+* Section 1 of Project Proposal
 
 ### Yuchen Zhou
 
@@ -27,6 +29,7 @@
 * Creating the media prototype.
 * Test the high fidelity and media prototype.
 * Participating in making the video for showcase.
+* Section 2 of Project Proposal
 
 ### Ye Yu
 
@@ -35,4 +38,3 @@
 * Creating high-fidelity prototype in Adobe XD
 * Creating poster for showcase
 * Creating information flyer for showcase
-
