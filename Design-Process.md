@@ -215,7 +215,8 @@ Iconography
 
 ## Low fidelity prototype
 
-Through group discussion and continuous improvement, we have produced the final low fidelity prototype by using Adobe XD, and the general process of low fidelity prototype improvement can be seen here.
+Through group discussion and continuous improvement, we have produced the final low fidelity prototype by using Adobe XD, and the general process of low fidelity prototype improvement can be seen in [Prototype](https://github.com/deco3500-2018/Hello-Bag/wiki/Prototype).
+
 
 ## User Evaluation
 
