@@ -1,5 +1,6 @@
 ### Fan Yu:
 
+* Part of the documentation of Project Proposal (Section 6, Change behavior)
 * Providing new ideas and new elements for the concept.
 * Making grammatical corrections to the document.
 * Making questionnaires to investigate the main direction of the concept.
@@ -9,7 +10,6 @@
 * Leading and participating in video shooting for showcase.
 * Summarizing the whole process.
 * Proposing improvement suggestions for future products.
-* Section 6 of Project Proposal
 
 ### Ruoran Zhao
 
