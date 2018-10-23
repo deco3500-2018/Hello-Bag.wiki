@@ -233,11 +233,14 @@ After connecting a series of devices, the tester donned shoes that were attached
 
 **Interview questions**
 1.	During the process of interaction, is there any place made you feel confused and do not know what to do next?
-I don't understand when these items should be used
+
+* I don't understand when these items should be used
 2.	Do you think the pet could attract you and make you insist of exercising?
-I think the pets are cute, the pet I chose was a cat, it has many different status, and I also can do many interactions with it. But I think if it can move (looks more live and natural) and has voice, it will be more attractive.
+
+* I think the pets are cute, the pet I chose was a cat, it has many different status, and I also can do many interactions with it. But I think if it can move (looks more live and natural) and has voice, it will be more attractive.
 3.	Do you have any other suggestions?
-I would like to have more variety of exercises instead of just running and walking.
+
+* I would like to have more variety of exercises instead of just running and walking.
 
 **New refine requirements** 
 1.	Pictures of animals in different states can be improved to make it more vivid, interactive, and even consider using animation and adding voice.
