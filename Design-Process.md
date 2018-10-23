@@ -254,6 +254,10 @@ After connecting a series of devices, the tester donned shoes that were attached
 ![](https://github.com/deco3500-2018/Hello-Bag/blob/master/photoOfApp(3).jpg)
 
 
+## ### First encounter scenario
+Emma is a first-year student in the Master of Applied Econometrics program at the university of Queensland. She just travels to and from school by bus every day and lacks much exercise. Actually, she wants to do more exercise because she knows the importance of sports, but she lacks the motivation. She downloaded many fitness apps before, but she did not stick to it because of the boring and unchanging information. One day, Emma saw the SportsLife application advertisement while she was waiting for the bus. She downloaded the app after she saw the cute animals and the introduction of interactive work out way. She was so surprised about this app, because it provides a new style of pedometer that feeds a digital pet with every minute. Emma began by choosing her own pet first, after she selected a cute cat as her digital pet, she just walked several steps, the pedometer recorded every step and the time she exercised was converted into “money” which can buy food or something for their pet. By sharing the per level with her friends, she feels she is so interested in exercising, and take his virtual pet everywhere she goes.
+
+
 
 
 
