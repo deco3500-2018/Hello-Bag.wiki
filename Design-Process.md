@@ -215,7 +215,7 @@ Iconography
 
 ## Low fidelity prototype
 
-Through group discussion and continuous improvement, we have produced the final low-precision model by using Adobe xd, and the general process of low-precision model improvement can be seen here.
+Through group discussion and continuous improvement, we have produced the final low fidelity prototype by using Adobe XD, and the general process of low fidelity prototype improvement can be seen here.
 
 ## User Evaluation
 
