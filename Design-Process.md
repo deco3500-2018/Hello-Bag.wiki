@@ -1,4 +1,7 @@
 # Phase 1
+For our previous concept, we have 4 functions: Workout planner, routine selection, result sharing, and reminders. But after the proposal presentation, we got some feedback, most of them think our app can’t stand out from the others in the market, because the concept is just a fitness application with standard features but there is nothing really that ‘forces’ users to work out daily. So, we did some research and read some papers, we come up with a new concept which is using digital pet to motivate people. People can interact with a digital pet: they can play with them, feed them and bath them.
+Users have to be physically active a pedometer, such as walking, running, or jumping, if they do more exercise, they can get more food for their pet. And by ranking the level of their pets to motivate user to do exercise.
+
 **User Research:**
 * Conclude findings based on domain research
 * Think about problem space and user requirements
